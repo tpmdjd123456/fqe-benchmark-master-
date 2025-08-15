@@ -1,0 +1,63 @@
+services:
+  postgres:
+    image: postgres:latest
+    container_name: postgres
+    environment:
+      PGDATA: /var/lib/postgresql/data/pgdata
+      POSTGRES_DB: db1
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123456
+    ports:
+      - "5432:5432"
+    volumes:
+      - tpch-data:/data
+      - pgvolume1:/var/lib/postgresql/data
+    networks:
+      - fqe-network
+
+  mysql:
+    image: bitnami/mysql:5.7.42-debian-11-r86
+    container_name: mysql
+    #restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: db1
+      MYSQL_USER: mysql
+      MYSQL_PASSWORD: 123456
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      #- ./custom-mysql.cnf:/etc/mysql/conf.d/custom-mysql.cnf
+      - tpch-data:/data
+    networks:
+      - fqe-network
+
+  mariadb:
+    image: mariadb:latest
+    container_name: mariadb
+    #restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: db1
+      MYSQL_USER: mariadb
+      MYSQL_PASSWORD: 123456
+    ports:
+      - "3307:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+      - tpch-data:/data
+    networks:
+      - fqe-network
+
+volumes:
+  pgvolume1:
+  mariadb_data:
+  mysql_data:
+  tpch-data:
+    external: true
+
+networks:
+  fqe-network:
+    name: fqe-network
+    external: true

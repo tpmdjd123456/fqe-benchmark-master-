@@ -1,0 +1,5986 @@
+{
+    "ranking": [
+      {
+        "averageExecutionTimeRank": 0.015005294612794607,
+        "averageSentIO": 11.85545214258059,
+        "availableFQEName": "Apache Spark",
+        "averageReceived": 1.1414482534834833,
+        "averageAvgMem": 18.167982512191315,
+        "averageAvgCpu": 4.797979797979798
+      },
+      {
+        "averageExecutionTimeRank": 0.14663017396184067,
+        "averageSentIO": 25.198249778362236,
+        "availableFQEName": "Dremio",
+        "averageReceived": 1.0813175174642844,
+        "averageAvgMem": 2.1362913907458534,
+        "averageAvgCpu": 0.030303030303030304
+      },
+      {
+        "averageExecutionTimeRank": 0.062379506172839536,
+        "averageSentIO": 31.233810742696125,
+        "availableFQEName": "Presto",
+        "averageReceived": 1.9247631546241617,
+        "averageAvgMem": 28.1522160822789,
+        "averageAvgCpu": 1.7171717171717171
+      },
+      {
+        "averageExecutionTimeRank": 0.006854469696969697,
+        "averageSentIO": 7.2955111108645045,
+        "availableFQEName": "Trino",
+        "averageReceived": 0.28791234287612066,
+        "averageAvgMem": 13.618733856883464,
+        "averageAvgCpu": 1.0909090909090908
+      }
+    ],
+    "failed": [
+      {
+        "queryId": 1,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 2,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 3,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 4,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 5,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 6,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 7,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 8,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 9,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 10,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 11,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 12,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 13,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 14,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 15,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 16,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 17,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 18,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 19,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 20,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 21,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 22,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 23,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 24,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 25,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 26,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 27,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 28,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 29,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 30,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 31,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 32,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 33,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 34,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 35,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 36,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 37,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 38,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 39,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 40,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 41,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 42,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 43,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 44,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 45,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 46,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 47,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 48,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 49,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 50,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 51,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 52,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 53,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 54,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 55,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 56,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 57,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 58,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 59,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 60,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 61,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 62,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 63,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 64,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 65,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 66,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 67,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 68,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 69,
+        "availableFQEName": "Dremio",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 70,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 71,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 72,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 73,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 74,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 75,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 76,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 77,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 78,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 79,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 80,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 81,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 82,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 83,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 84,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 85,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 86,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 87,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 88,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 89,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 90,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 91,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 92,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 93,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 94,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 95,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 96,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 97,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 98,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 99,
+        "availableFQEName": "Dremio",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 100,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 101,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 102,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 103,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 104,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 105,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 106,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 107,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 108,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 109,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 110,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 111,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 112,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 113,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 114,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 115,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 116,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 117,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 118,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 119,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 120,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 121,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 122,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 123,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 124,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 125,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 126,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 127,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 128,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 129,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 130,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 131,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 132,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 133,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 134,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 135,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 136,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 137,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 138,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 139,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 140,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 141,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 142,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 143,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 144,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 145,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 146,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 147,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 148,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 149,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 150,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 151,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 152,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 153,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 154,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 155,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 156,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 157,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 158,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 159,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 160,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 161,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 162,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 163,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 164,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 165,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 166,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 167,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 168,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 169,
+        "availableFQEName": "Presto",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 170,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 171,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 172,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 173,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 174,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 175,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 176,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 177,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 178,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 179,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 180,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 181,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 182,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 183,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 184,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 185,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 186,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 187,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 188,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 189,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 190,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 191,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 192,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 193,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 194,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 195,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 196,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 197,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 198,
+        "availableFQEName": "Presto",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 199,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 200,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 201,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 202,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 203,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 204,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 205,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 206,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 207,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 208,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 209,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 210,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 211,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 212,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 213,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 214,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 215,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 216,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 217,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 218,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 219,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 220,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 221,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 222,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 223,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 224,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 225,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 226,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 227,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 228,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 229,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 230,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 231,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 232,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 233,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 234,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 235,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 236,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 237,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 238,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 239,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 240,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 241,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 242,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 243,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 244,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 245,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 246,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 247,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 248,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 249,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 250,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 251,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 252,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 253,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 254,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 255,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 256,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 257,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 258,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 259,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 260,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 261,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 262,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 263,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 264,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 265,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 266,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 267,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 268,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 269,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 270,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 271,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 272,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 273,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 274,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 275,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 276,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 277,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 278,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 279,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 280,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 281,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 282,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 283,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 284,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 285,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 286,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 287,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 288,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 289,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 290,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 291,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 292,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 293,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 294,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 295,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 296,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 297,
+        "availableFQEName": "Trino",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 298,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 299,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 300,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 301,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 302,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 303,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 304,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 305,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 306,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 307,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 308,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 309,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 310,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 311,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 312,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 313,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 314,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 315,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 316,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 317,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 318,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 319,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 320,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 321,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 322,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 323,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 324,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 325,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 326,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 327,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 328,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 329,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 330,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 331,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 332,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 333,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 334,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 335,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 336,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 337,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 338,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 339,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 340,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 341,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 342,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 343,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 344,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 345,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 346,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 347,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 348,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 349,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 350,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 351,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 352,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 353,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 354,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 355,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 356,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 357,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 358,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 359,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 360,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 361,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 362,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 363,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 364,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 365,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 366,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 367,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 1,
+        "successCount": 0
+      },
+      {
+        "queryId": 368,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 369,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 370,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 371,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 372,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 373,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 374,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 375,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 376,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 377,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 378,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 379,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 380,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 381,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 382,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 383,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 384,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 385,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 386,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 387,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 388,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 389,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 390,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 391,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 392,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 393,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 394,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 395,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      },
+      {
+        "queryId": 396,
+        "availableFQEName": "Apache Spark",
+        "failedCount": 0,
+        "successCount": 1
+      }
+    ],
+    "units": {
+      "executionTime": "h",
+      "memory": "GiB",
+      "sentIo": "MiB",
+      "receivedIo": "GiB"
+    },
+    "results": [
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 298,
+        "averageExecutionTime": 0.0029191666666666667,
+        "averageSentData": 2.740459442138672,
+        "averageReceivedData": 0.07033220306038857,
+        "averageAvgCpu": 15,
+        "averageAvgMem": 2.763967514038086
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 299,
+        "averageExecutionTime": 0.011490833333333334,
+        "averageSentData": 19.47457790374756,
+        "averageReceivedData": 1.279194719158113,
+        "averageAvgCpu": 10,
+        "averageAvgMem": 5.528058623895049
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 300,
+        "averageExecutionTime": 0.01674833333333333,
+        "averageSentData": 22.04628276824951,
+        "averageReceivedData": 1.46243020799011,
+        "averageAvgCpu": 10,
+        "averageAvgMem": 8.988842555321753
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 301,
+        "averageExecutionTime": 0.003478055555555556,
+        "averageSentData": 5.057757377624512,
+        "averageReceivedData": 0.10882976092398167,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 12.097330093383789
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 302,
+        "averageExecutionTime": 0.0028494444444444444,
+        "averageSentData": 3.8045854568481445,
+        "averageReceivedData": 0.049191802740097046,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 12.382923126220703
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 303,
+        "averageExecutionTime": 0.0467925,
+        "averageSentData": 54.83758544921875,
+        "averageReceivedData": 4.545847753062844,
+        "averageAvgCpu": 9,
+        "averageAvgMem": 10.737470065243542
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 304,
+        "averageExecutionTime": 0.0076166666666666666,
+        "averageSentData": 3.3055238723754883,
+        "averageReceivedData": 0.3345423527061939,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 10.85172144509852
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 305,
+        "averageExecutionTime": 0.013431944444444444,
+        "averageSentData": 9.76083755493164,
+        "averageReceivedData": 1.0314448298886418,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 13.097595977596939
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 306,
+        "averageExecutionTime": 0.026240555555555555,
+        "averageSentData": 19.062358856201172,
+        "averageReceivedData": 1.9652306726202369,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 13.526703261770308
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 307,
+        "averageExecutionTime": 0.012601944444444445,
+        "averageSentData": 18.388656616210938,
+        "averageReceivedData": 1.1510455030947924,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 13.471062469296157
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 308,
+        "averageExecutionTime": 0.01666527777777778,
+        "averageSentData": 11.01550579071045,
+        "averageReceivedData": 1.1537128509953618,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 13.393080392852426
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 309,
+        "averageExecutionTime": 0.00798111111111111,
+        "averageSentData": 4.751187324523926,
+        "averageReceivedData": 0.38746312260627747,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 17.147228240966797
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 310,
+        "averageExecutionTime": 0.007535277777777778,
+        "averageSentData": 6.838212013244629,
+        "averageReceivedData": 0.3329955078661442,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 12.65226618386805
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 311,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 312,
+        "averageExecutionTime": 0.0484025,
+        "averageSentData": 37.778425216674805,
+        "averageReceivedData": 4.099331277422607,
+        "averageAvgCpu": 8,
+        "averageAvgMem": 16.391410402953625
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 313,
+        "averageExecutionTime": 0.045614166666666664,
+        "averageSentData": 45.117323875427246,
+        "averageReceivedData": 3.462972472421825,
+        "averageAvgCpu": 8,
+        "averageAvgMem": 14.159523682668805
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 314,
+        "averageExecutionTime": 0.019011111111111114,
+        "averageSentData": 10.677093505859375,
+        "averageReceivedData": 1.2173445876687765,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 13.323103767819703
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 315,
+        "averageExecutionTime": 0.029140833333333335,
+        "averageSentData": 18.816697120666504,
+        "averageReceivedData": 2.179696044884622,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 17.49995248951018
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 316,
+        "averageExecutionTime": 0.012148333333333334,
+        "averageSentData": 8.990715026855469,
+        "averageReceivedData": 0.9231780935078859,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 22.854907225817442
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 317,
+        "averageExecutionTime": 0.024518888888888892,
+        "averageSentData": 17.34835720062256,
+        "averageReceivedData": 1.773240689188242,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 23.985513474792242
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 318,
+        "averageExecutionTime": 0.003159166666666667,
+        "averageSentData": 0.8201789855957031,
+        "averageReceivedData": 0.01538703590631485,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 24.47401237487793
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 319,
+        "averageExecutionTime": 0.028697499999999997,
+        "averageSentData": 19.223952293395996,
+        "averageReceivedData": 1.985125950537622,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 24.80299689527601
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 320,
+        "averageExecutionTime": 0.010746944444444444,
+        "averageSentData": 7.251615524291992,
+        "averageReceivedData": 0.7821780135855079,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 24.792065620422363
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 321,
+        "averageExecutionTime": 0.001547222222222222,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 24.813854217529297
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 322,
+        "averageExecutionTime": 0.014841944444444444,
+        "averageSentData": 19.646055221557617,
+        "averageReceivedData": 1.0308718523010612,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 24.466134388931096
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 323,
+        "averageExecutionTime": 0.00972638888888889,
+        "averageSentData": 8.065964698791504,
+        "averageReceivedData": 0.8250514389947057,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 24.6157169342041
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 324,
+        "averageExecutionTime": 0.018352500000000004,
+        "averageSentData": 18.062240600585938,
+        "averageReceivedData": 2.0060205589979887,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 24.48450960405171
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 325,
+        "averageExecutionTime": 0.014222777777777777,
+        "averageSentData": 10.51343059539795,
+        "averageReceivedData": 1.1471355333924294,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 22.728775024414062
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 326,
+        "averageExecutionTime": 0.01393888888888889,
+        "averageSentData": 19.167945861816406,
+        "averageReceivedData": 1.18842379655689,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 21.460970560088754
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 327,
+        "averageExecutionTime": 0.019613055555555554,
+        "averageSentData": 12.139921188354492,
+        "averageReceivedData": 1.2137732170522213,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 21.234618186950684
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 328,
+        "averageExecutionTime": 0.020780555555555556,
+        "averageSentData": 12.764162063598633,
+        "averageReceivedData": 1.3257020926102996,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 21.542724609375
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 329,
+        "averageExecutionTime": 0.014593055555555557,
+        "averageSentData": 18.00296115875244,
+        "averageReceivedData": 1.1024905508384109,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 21.89505132008344
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 330,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 331,
+        "averageExecutionTime": 0.027996944444444446,
+        "averageSentData": 44.79973316192627,
+        "averageReceivedData": 3.228719176724553,
+        "averageAvgCpu": 11,
+        "averageAvgMem": 11.489800192415714
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 332,
+        "averageExecutionTime": 0.009525277777777777,
+        "averageSentData": 4.426186561584473,
+        "averageReceivedData": 0.5314276237040758,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 11.553991317749023
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 333,
+        "averageExecutionTime": 0.00026638888888888887,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 12.784675598144531
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 334,
+        "averageExecutionTime": 0.01128888888888889,
+        "averageSentData": 5.391129493713379,
+        "averageReceivedData": 0.775228401646018,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 9.85159606859088
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 335,
+        "averageExecutionTime": 0.009643611111111111,
+        "averageSentData": 3.046255111694336,
+        "averageReceivedData": 0.6552010010927916,
+        "averageAvgCpu": 8,
+        "averageAvgMem": 10.801918983459473
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 336,
+        "averageExecutionTime": 0.0013644444444444444,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 12.385486602783203
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 337,
+        "averageExecutionTime": 0.004360277777777778,
+        "averageSentData": 1.2547311782836914,
+        "averageReceivedData": 0.14844699949026108,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 11.544515609741211
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 338,
+        "averageExecutionTime": 0.025073333333333333,
+        "averageSentData": 26.716350555419922,
+        "averageReceivedData": 1.8703166069462895,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 12.615985488519073
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 339,
+        "averageExecutionTime": 0.0145275,
+        "averageSentData": 8.708521842956543,
+        "averageReceivedData": 0.8954182723537087,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 13.862707138061523
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 340,
+        "averageExecutionTime": 0.003582777777777778,
+        "averageSentData": 2.5549192428588867,
+        "averageReceivedData": 0.16687162034213543,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 14.13510513305664
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 341,
+        "averageExecutionTime": 0.0110625,
+        "averageSentData": 8.482271194458008,
+        "averageReceivedData": 0.6146729309111834,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 12.476105690002441
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 342,
+        "averageExecutionTime": 0.02787472222222222,
+        "averageSentData": 22.822181701660156,
+        "averageReceivedData": 2.3353153998032212,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 15.353517705574632
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 343,
+        "averageExecutionTime": 0.017011944444444444,
+        "averageSentData": 10.820061683654785,
+        "averageReceivedData": 1.2196340849623084,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 17.705910273827612
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 344,
+        "averageExecutionTime": 0.015594444444444444,
+        "averageSentData": 8.87048053741455,
+        "averageReceivedData": 0.925273003987968,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 16.32613690663129
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 345,
+        "averageExecutionTime": 0.012128888888888889,
+        "averageSentData": 7.750880241394043,
+        "averageReceivedData": 0.7872246727347374,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 17.99081878643483
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 346,
+        "averageExecutionTime": 0.014058333333333334,
+        "averageSentData": 8.2888822555542,
+        "averageReceivedData": 0.8803169587627053,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 18.49298858642578
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 347,
+        "averageExecutionTime": 0.018379444444444445,
+        "averageSentData": 16.467167854309082,
+        "averageReceivedData": 1.537661167792976,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 18.398139407858253
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 348,
+        "averageExecutionTime": 0.011796388888888888,
+        "averageSentData": 6.797178268432617,
+        "averageReceivedData": 0.7834259560331702,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 18.934790801256895
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 349,
+        "averageExecutionTime": 0.02151861111111111,
+        "averageSentData": 16.37430477142334,
+        "averageReceivedData": 1.9676517145708203,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 20.081326484680176
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 350,
+        "averageExecutionTime": 0.009316666666666666,
+        "averageSentData": 4.819218635559082,
+        "averageReceivedData": 0.41166092548519373,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 21.928359985351562
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 351,
+        "averageExecutionTime": 0.015435277777777777,
+        "averageSentData": 15.272603034973145,
+        "averageReceivedData": 1.5564472144469619,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 22.836087544448674
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 352,
+        "averageExecutionTime": 0.011323055555555555,
+        "averageSentData": 8.22215747833252,
+        "averageReceivedData": 0.6565923690795898,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 24.93814392015338
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 353,
+        "averageExecutionTime": 0.011793333333333333,
+        "averageSentData": 5.770462989807129,
+        "averageReceivedData": 0.7867484670132399,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 25.12936782836914
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 354,
+        "averageExecutionTime": 0.01812777777777778,
+        "averageSentData": 15.52652359008789,
+        "averageReceivedData": 1.9793804632499814,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 25.631159100681543
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 355,
+        "averageExecutionTime": 0.020829999999999998,
+        "averageSentData": 12.504783630371094,
+        "averageReceivedData": 2.638667435385287,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 26.184886932373047
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 356,
+        "averageExecutionTime": 0.0042922222222222224,
+        "averageSentData": 1.1236791610717773,
+        "averageReceivedData": 0.13513372465968132,
+        "averageAvgCpu": 9,
+        "averageAvgMem": 24.128042221069336
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 357,
+        "averageExecutionTime": 0.015532777777777777,
+        "averageSentData": 8.175256729125977,
+        "averageReceivedData": 0.9645840525627136,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 21.897080102935433
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 358,
+        "averageExecutionTime": 0.043991388888888885,
+        "averageSentData": 27.733156204223633,
+        "averageReceivedData": 3.4338418636471033,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 25.018975257873535
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 359,
+        "averageExecutionTime": 0.019530555555555554,
+        "averageSentData": 10.6156587600708,
+        "averageReceivedData": 1.941548583097756,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 21.141950130462646
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 360,
+        "averageExecutionTime": 0.015272500000000001,
+        "averageSentData": 12.029289245605469,
+        "averageReceivedData": 1.1275697285309434,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 24.975746789947152
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 361,
+        "averageExecutionTime": 0.022222222222222223,
+        "averageSentData": 10.166057586669922,
+        "averageReceivedData": 1.043281938880682,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 26.111105918884277
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 362,
+        "averageExecutionTime": 0.023418055555555553,
+        "averageSentData": 13.533103942871094,
+        "averageReceivedData": 2.144192430190742,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 26.532496981322765
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 363,
+        "averageExecutionTime": 0.01313888888888889,
+        "averageSentData": 10.108637809753418,
+        "averageReceivedData": 1.2567850574851036,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 26.449839019216597
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 364,
+        "averageExecutionTime": 0.023251944444444443,
+        "averageSentData": 18.913814544677734,
+        "averageReceivedData": 1.8253882583230734,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 26.388666364364326
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 365,
+        "averageExecutionTime": 0.018770555555555558,
+        "averageSentData": 13.532811164855957,
+        "averageReceivedData": 1.5878797844052315,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 26.45613152626902
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 366,
+        "averageExecutionTime": 0.022357222222222223,
+        "averageSentData": 18.337154388427734,
+        "averageReceivedData": 1.9422865165397525,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 26.19536632951349
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 367,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 368,
+        "averageExecutionTime": 0.011826944444444445,
+        "averageSentData": 8.955578804016113,
+        "averageReceivedData": 1.147562843747437,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 7.619435119442642
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 369,
+        "averageExecutionTime": 0.015231111111111112,
+        "averageSentData": 12.141473770141602,
+        "averageReceivedData": 1.1176801137626171,
+        "averageAvgCpu": 8,
+        "averageAvgMem": 10.99203554727137
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 370,
+        "averageExecutionTime": 0.028981944444444446,
+        "averageSentData": 24.82814598083496,
+        "averageReceivedData": 2.497189617715776,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 13.775959014892578
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 371,
+        "averageExecutionTime": 0.001895,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 15.787071228027344
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 372,
+        "averageExecutionTime": 0.022741388888888887,
+        "averageSentData": 20.23227024078369,
+        "averageReceivedData": 2.060155166313052,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 15.873543633148074
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 373,
+        "averageExecutionTime": 0.037691388888888885,
+        "averageSentData": 30.086345672607422,
+        "averageReceivedData": 3.191824436187744,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 19.35920442827046
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 374,
+        "averageExecutionTime": 0.022263333333333333,
+        "averageSentData": 24.06328296661377,
+        "averageReceivedData": 1.8465560162439942,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 17.146556429564953
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 375,
+        "averageExecutionTime": 0.013578611111111112,
+        "averageSentData": 6.970385551452637,
+        "averageReceivedData": 0.7387357661500573,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 20.03778839111328
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 376,
+        "averageExecutionTime": 0.04231083333333333,
+        "averageSentData": 33.403133392333984,
+        "averageReceivedData": 3.2648449735715985,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 22.93231439590454
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 377,
+        "averageExecutionTime": 0.0017111111111111112,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 24.145755767822266
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 378,
+        "averageExecutionTime": 0.02347166666666667,
+        "averageSentData": 14.457937240600586,
+        "averageReceivedData": 1.512924033217132,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 23.35942882951349
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 379,
+        "averageExecutionTime": 0.0016950000000000001,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 23.353660583496094
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 380,
+        "averageExecutionTime": 0.0012222222222222222,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 23.432544708251953
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 381,
+        "averageExecutionTime": 0.002689444444444445,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 23.467571258544922
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 382,
+        "averageExecutionTime": 0.003848611111111111,
+        "averageSentData": 1.3117866516113281,
+        "averageReceivedData": 0.12117375712841749,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 18.95113754272461
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 383,
+        "averageExecutionTime": 0.013984722222222223,
+        "averageSentData": 18.4782075881958,
+        "averageReceivedData": 1.138755020685494,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 19.04917271900922
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 384,
+        "averageExecutionTime": 0.024920833333333333,
+        "averageSentData": 28.92843246459961,
+        "averageReceivedData": 2.052206790074706,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 19.542962391860783
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 385,
+        "averageExecutionTime": 0.014326111111111112,
+        "averageSentData": 9.163553237915039,
+        "averageReceivedData": 0.8918649107217789,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 20.308710733428597
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 386,
+        "averageExecutionTime": 0.015280277777777778,
+        "averageSentData": 9.20453929901123,
+        "averageReceivedData": 0.891465587541461,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 20.019561131484807
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 387,
+        "averageExecutionTime": 0.004167777777777777,
+        "averageSentData": 2.4062652587890625,
+        "averageReceivedData": 0.21013361308723688,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 19.95676612854004
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 388,
+        "averageExecutionTime": 0.0013541666666666667,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 18.668182373046875
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 389,
+        "averageExecutionTime": 0.004739166666666667,
+        "averageSentData": 2.338825225830078,
+        "averageReceivedData": 0.2878950536251068,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 18.72498321533203
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 390,
+        "averageExecutionTime": 0.02166222222222222,
+        "averageSentData": 9.551338195800781,
+        "averageReceivedData": 1.2560102455317974,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 19.073354244232178
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 391,
+        "averageExecutionTime": 0.006828888888888889,
+        "averageSentData": 3.9738779067993164,
+        "averageReceivedData": 0.40811749640852213,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 19.47864278126508
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 392,
+        "averageExecutionTime": 0.009086944444444444,
+        "averageSentData": 3.218364715576172,
+        "averageReceivedData": 0.3849194282665849,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 19.717209815979004
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 393,
+        "averageExecutionTime": 0.008746944444444444,
+        "averageSentData": 5.256752967834473,
+        "averageReceivedData": 0.5673466986045241,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 19.816452980041504
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 394,
+        "averageExecutionTime": 0.016099722222222224,
+        "averageSentData": 8.811263084411621,
+        "averageReceivedData": 1.2666078666225076,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 22.280364354141057
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 395,
+        "averageExecutionTime": 0.01464361111111111,
+        "averageSentData": 18.492161750793457,
+        "averageReceivedData": 0.8279163176193833,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 22.926360447891057
+      },
+      {
+        "availableFQEName": "Apache Spark",
+        "queryId": 396,
+        "averageExecutionTime": 0.007458055555555556,
+        "averageSentData": 1.9896650314331055,
+        "averageReceivedData": 0.4165124446153641,
+        "averageAvgCpu": 8,
+        "averageAvgMem": 23.94052505493164
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 1,
+        "averageExecutionTime": 0.05391055555555555,
+        "averageSentData": 8.49131965637207,
+        "averageReceivedData": 0.36286729481071234,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.128524932079017
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 2,
+        "averageExecutionTime": 0.19042222222222224,
+        "averageSentData": 60.015377044677734,
+        "averageReceivedData": 1.728807250969112,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 5.489333618432283
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 3,
+        "averageExecutionTime": 0.2105175,
+        "averageSentData": 52.48287105560303,
+        "averageReceivedData": 2.184786558151245,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.678840074688196
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 4,
+        "averageExecutionTime": 0.05057194444444444,
+        "averageSentData": 5.565448760986328,
+        "averageReceivedData": 0.24813394527882338,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.2248528515920043
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 5,
+        "averageExecutionTime": 0.015301666666666668,
+        "averageSentData": 1.2860918045043945,
+        "averageReceivedData": 0.08131509833037853,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.143472943454981
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 6,
+        "averageExecutionTime": 0.4759352777777777,
+        "averageSentData": 156.7368049621582,
+        "averageReceivedData": 4.618545696139336,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.2221807846799493
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 7,
+        "averageExecutionTime": 0.11958555555555556,
+        "averageSentData": 11.589019775390625,
+        "averageReceivedData": 0.5114941028878093,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.318975660018623
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 8,
+        "averageExecutionTime": 0.3127286111111111,
+        "averageSentData": 66.57688331604004,
+        "averageReceivedData": 2.5926712825894356,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.7236094642430544
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 9,
+        "averageExecutionTime": 0.23329833333333333,
+        "averageSentData": 45.747249603271484,
+        "averageReceivedData": 2.2945609902963042,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.483502959832549
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 10,
+        "averageExecutionTime": 0.1206086111111111,
+        "averageSentData": 25.22137451171875,
+        "averageReceivedData": 1.3201141636818647,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.0973172271624207
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 11,
+        "averageExecutionTime": 0.012223888888888888,
+        "averageSentData": 1.4527959823608398,
+        "averageReceivedData": 0.07964058499783278,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.509242375381291
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 12,
+        "averageExecutionTime": 0.18211194444444445,
+        "averageSentData": 19.918901443481445,
+        "averageReceivedData": 0.5768208187073469,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.60489403270185
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 13,
+        "averageExecutionTime": 0.12467472222222223,
+        "averageSentData": 11.767660140991211,
+        "averageReceivedData": 0.5076649645343423,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.478809891268611
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 14,
+        "averageExecutionTime": 1.1101897222222221,
+        "averageSentData": 125.96732425689697,
+        "averageReceivedData": 6.576349317096174,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.429093459621072
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 15,
+        "averageExecutionTime": 1.1841163888888888,
+        "averageSentData": 131.31768798828125,
+        "averageReceivedData": 4.267564150504768,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.543376020155847
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 16,
+        "averageExecutionTime": 0.3153402777777778,
+        "averageSentData": 33.606475830078125,
+        "averageReceivedData": 1.0690098404884338,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.8002662118524313
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 17,
+        "averageExecutionTime": 0.25625055555555554,
+        "averageSentData": 60.796932220458984,
+        "averageReceivedData": 2.9917769879102707,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.732758028432727
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 18,
+        "averageExecutionTime": 0.10096666666666666,
+        "averageSentData": 14.437975883483887,
+        "averageReceivedData": 0.8133491110056639,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.567786755040288
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 19,
+        "averageExecutionTime": 0.005683333333333334,
+        "averageSentData": 0.06846427917480469,
+        "averageReceivedData": 0.0022221067920327187,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.490746815688908
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 20,
+        "averageExecutionTime": 0.005836388888888889,
+        "averageSentData": 0.43431949615478516,
+        "averageReceivedData": 0.022280704230070114,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.53192138671875
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 21,
+        "averageExecutionTime": 0.009914444444444444,
+        "averageSentData": 0.010710716247558594,
+        "averageReceivedData": 0.000006398186087608337,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.4479637145996094
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 22,
+        "averageExecutionTime": 0.42979055555555556,
+        "averageSentData": 49.165276527404785,
+        "averageReceivedData": 2.314377478323877,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.9946032650768757
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 23,
+        "averageExecutionTime": 0.21072944444444444,
+        "averageSentData": 22.098937034606934,
+        "averageReceivedData": 0.9879418723285198,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.4679922806099057
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 24,
+        "averageExecutionTime": 0.015292499999999999,
+        "averageSentData": 3.703336715698242,
+        "averageReceivedData": 0.20090807136148214,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.1409955704584718
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 25,
+        "averageExecutionTime": 0.2346688888888889,
+        "averageSentData": 89.99926853179932,
+        "averageReceivedData": 3.8405496133491397,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.7931596282869577
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 26,
+        "averageExecutionTime": 0.0008961111111111111,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.602245330810547
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 27,
+        "averageExecutionTime": 0.20636777777777782,
+        "averageSentData": 33.19754409790039,
+        "averageReceivedData": 1.578434219583869,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.6447958992794156
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 28,
+        "averageExecutionTime": 0.22045694444444444,
+        "averageSentData": 27.02041530609131,
+        "averageReceivedData": 1.4185277298092842,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.6223681634292006
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 29,
+        "averageExecutionTime": 0.24841138888888886,
+        "averageSentData": 63.00871753692627,
+        "averageReceivedData": 1.6495052054524422,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 4.579393249936402
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 30,
+        "averageExecutionTime": 0.23936166666666667,
+        "averageSentData": 31.1126651763916,
+        "averageReceivedData": 1.4486349476501346,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.672791162505746
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 31,
+        "averageExecutionTime": 0.0972338888888889,
+        "averageSentData": 11.02251148223877,
+        "averageReceivedData": 0.21651605796068907,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.6627409672364593
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 32,
+        "averageExecutionTime": 0.19062222222222222,
+        "averageSentData": 39.3962984085083,
+        "averageReceivedData": 1.2443158449605107,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.797890995629132
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 33,
+        "averageExecutionTime": 0.9701619444444445,
+        "averageSentData": 213.9534273147583,
+        "averageReceivedData": 9.749681856483221,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.6674712067469954
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 34,
+        "averageExecutionTime": 0.2384463888888889,
+        "averageSentData": 83.50708389282227,
+        "averageReceivedData": 3.358182546682656,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.505965338088572
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 35,
+        "averageExecutionTime": 0.11430972222222222,
+        "averageSentData": 14.927449226379395,
+        "averageReceivedData": 0.7507410496473312,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.9937990624457598
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 36,
+        "averageExecutionTime": 0.0019305555555555556,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.7871742248535156
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 37,
+        "averageExecutionTime": 0.2463038888888889,
+        "averageSentData": 22.513338088989258,
+        "averageReceivedData": 0.993933673016727,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.778042216785252
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 38,
+        "averageExecutionTime": 0.0025147222222222224,
+        "averageSentData": 0.006680488586425781,
+        "averageReceivedData": 0.000010895542800426483,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.7783985137939453
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 39,
+        "averageExecutionTime": 0.003323333333333333,
+        "averageSentData": 0.2489919662475586,
+        "averageReceivedData": 0.010041316971182823,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 2.8460445404052734
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 40,
+        "averageExecutionTime": 0.07016166666666666,
+        "averageSentData": 6.573742866516113,
+        "averageReceivedData": 0.3315453948453069,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.856900691986084
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 41,
+        "averageExecutionTime": 0.2637097222222222,
+        "averageSentData": 35.540663719177246,
+        "averageReceivedData": 2.192694019526243,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.631022669374943
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 42,
+        "averageExecutionTime": 0.1091911111111111,
+        "averageSentData": 26.49440288543701,
+        "averageReceivedData": 1.8069410044699907,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.9230533596128225
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 43,
+        "averageExecutionTime": 0.04912944444444445,
+        "averageSentData": 4.860100746154785,
+        "averageReceivedData": 0.28959638345986605,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.8789342790842056
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 44,
+        "averageExecutionTime": 0.07498305555555557,
+        "averageSentData": 17.335506439208984,
+        "averageReceivedData": 0.7683745482936502,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.949657551944256
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 45,
+        "averageExecutionTime": 0.5475475,
+        "averageSentData": 95.47361946105957,
+        "averageReceivedData": 3.4240373326465487,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.302745216526091
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 46,
+        "averageExecutionTime": 0.2835902777777778,
+        "averageSentData": 31.159618377685547,
+        "averageReceivedData": 1.5493170954287052,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.0748227536678314
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 47,
+        "averageExecutionTime": 0.26088694444444444,
+        "averageSentData": 25.952119827270508,
+        "averageReceivedData": 1.008590624667704,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.0344257028773427
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 48,
+        "averageExecutionTime": 0.22453472222222223,
+        "averageSentData": 22.289854049682617,
+        "averageReceivedData": 0.9903080882504582,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.918497519567609
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 49,
+        "averageExecutionTime": 0.22219666666666665,
+        "averageSentData": 23.035297393798828,
+        "averageReceivedData": 1.107244978658855,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.917085036635399
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 50,
+        "averageExecutionTime": 0.4106,
+        "averageSentData": 43.982412338256836,
+        "averageReceivedData": 1.7415805235505104,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.9465457191690803
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 51,
+        "averageExecutionTime": 0.19822583333333332,
+        "averageSentData": 22.17680072784424,
+        "averageReceivedData": 0.9937121355906129,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.9017579816281796
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 52,
+        "averageExecutionTime": 0.044491388888888886,
+        "averageSentData": 6.817543983459473,
+        "averageReceivedData": 0.3305047322064638,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.9285647068172693
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 53,
+        "averageExecutionTime": 0.10549,
+        "averageSentData": 24.752751350402832,
+        "averageReceivedData": 1.1379526890814304,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.0161349773406982
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 54,
+        "averageExecutionTime": 0.19975,
+        "averageSentData": 43.391568183898926,
+        "averageReceivedData": 1.8528643306344748,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.114908726885915
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 55,
+        "averageExecutionTime": 0.198885,
+        "averageSentData": 47.25486373901367,
+        "averageReceivedData": 1.7500569708645344,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.064679717645049
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 56,
+        "averageExecutionTime": 0.21981027777777776,
+        "averageSentData": 49.10222244262695,
+        "averageReceivedData": 2.0074843326583505,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.177599781192839
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 57,
+        "averageExecutionTime": 0.20013250000000002,
+        "averageSentData": 38.12854480743408,
+        "averageReceivedData": 1.8899704925715923,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.0102082565426826
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 58,
+        "averageExecutionTime": 0.0073080555555555555,
+        "averageSentData": 0.7590465545654297,
+        "averageReceivedData": 0.024884996004402637,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.9218263626098633
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 59,
+        "averageExecutionTime": 0.061450833333333336,
+        "averageSentData": 7.660538673400879,
+        "averageReceivedData": 0.39527480211108923,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.925175666809082
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 60,
+        "averageExecutionTime": 0.0037863888888888886,
+        "averageSentData": 0.0005359649658203125,
+        "averageReceivedData": 3.46451997756958e-7,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 2.9190502166748047
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 61,
+        "averageExecutionTime": 0.2931461111111111,
+        "averageSentData": 114.82256031036377,
+        "averageReceivedData": 6.525454670190811,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 6.5133189568296075
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 62,
+        "averageExecutionTime": 0.20127055555555554,
+        "averageSentData": 24.322221755981445,
+        "averageReceivedData": 1.1105244737118483,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.363412751816213
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 63,
+        "averageExecutionTime": 0.23323194444444442,
+        "averageSentData": 33.12277030944824,
+        "averageReceivedData": 1.773797101341188,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.515286508947611
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 64,
+        "averageExecutionTime": 0.04901666666666667,
+        "averageSentData": 8.182272911071777,
+        "averageReceivedData": 0.2741741370409727,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 4.546555394306779
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 65,
+        "averageExecutionTime": 0.22058277777777777,
+        "averageSentData": 38.26717948913574,
+        "averageReceivedData": 2.4796053040772676,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.885573768056929
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 66,
+        "averageExecutionTime": 0.22897305555555555,
+        "averageSentData": 64.32174110412598,
+        "averageReceivedData": 1.7432766500860453,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 6.760507601313293
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 67,
+        "averageExecutionTime": 0.2192661111111111,
+        "averageSentData": 32.00515842437744,
+        "averageReceivedData": 2.0329381758347154,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.1721269618719816
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 68,
+        "averageExecutionTime": 0.24271833333333334,
+        "averageSentData": 31.33146095275879,
+        "averageReceivedData": 1.0511594731360674,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.1937026623636484
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 69,
+        "averageExecutionTime": 0.3113097222222222,
+        "averageSentData": 37.13597774505615,
+        "averageReceivedData": 1.854284674860537,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 3.1454253597185016
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 70,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 71,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 72,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 73,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 74,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 75,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 76,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 77,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 78,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 79,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 80,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 81,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 82,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 83,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 84,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 85,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 86,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 87,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 88,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 89,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 90,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 91,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 92,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 93,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 94,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 95,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 96,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 97,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 98,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Dremio",
+        "queryId": 99,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 100,
+        "averageExecutionTime": 0.007203888888888889,
+        "averageSentData": 3.930805206298828,
+        "averageReceivedData": 0.23851686622947454,
+        "averageAvgCpu": 8,
+        "averageAvgMem": 4.349373817443848
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 101,
+        "averageExecutionTime": 0.05231388888888889,
+        "averageSentData": 24.732407569885254,
+        "averageReceivedData": 1.4724712939932942,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 10.76270325947553
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 102,
+        "averageExecutionTime": 0.06777,
+        "averageSentData": 51.97552299499512,
+        "averageReceivedData": 3.479252688586712,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 18.06563531141728
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 103,
+        "averageExecutionTime": 0.017325833333333332,
+        "averageSentData": 4.164661407470703,
+        "averageReceivedData": 0.23057172633707523,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 21.558651447296143
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 104,
+        "averageExecutionTime": 0.09908722222222223,
+        "averageSentData": 38.493003845214844,
+        "averageReceivedData": 2.6669760905206203,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 21.593877241015434
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 105,
+        "averageExecutionTime": 0.09577833333333334,
+        "averageSentData": 181.20440578460693,
+        "averageReceivedData": 10.56077254191041,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 21.82681413087994
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 106,
+        "averageExecutionTime": 0.029177500000000002,
+        "averageSentData": 8.815878868103027,
+        "averageReceivedData": 0.4908775771036744,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 22.002113614231348
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 107,
+        "averageExecutionTime": 0.03576861111111111,
+        "averageSentData": 18.33072280883789,
+        "averageReceivedData": 1.2548412680625916,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 22.026731153950095
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 108,
+        "averageExecutionTime": 0.07618916666666668,
+        "averageSentData": 37.33061504364014,
+        "averageReceivedData": 2.2942340653389692,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 22.094842637889087
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 109,
+        "averageExecutionTime": 0.04797111111111112,
+        "averageSentData": 19.538235664367676,
+        "averageReceivedData": 1.2511800331994891,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 22.334193316288292
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 110,
+        "averageExecutionTime": 0.07593472222222222,
+        "averageSentData": 25.945286750793457,
+        "averageReceivedData": 1.4158605206757784,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 22.353119550272822
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 111,
+        "averageExecutionTime": 0.03498444444444444,
+        "averageSentData": 19.384324073791504,
+        "averageReceivedData": 1.1300768414512277,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 22.40600848197937
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 112,
+        "averageExecutionTime": 0.06097527777777778,
+        "averageSentData": 11.695878982543945,
+        "averageReceivedData": 0.5091912439092994,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 22.525745254941285
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 113,
+        "averageExecutionTime": 0.40064055555555556,
+        "averageSentData": 94.17142963409424,
+        "averageReceivedData": 4.892539829015732,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 22.852115377783775
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 114,
+        "averageExecutionTime": 0.24212388888888886,
+        "averageSentData": 67.84047603607178,
+        "averageReceivedData": 4.218188319355249,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 23.198400899767876
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 115,
+        "averageExecutionTime": 0.07886972222222222,
+        "averageSentData": 103.14291858673096,
+        "averageReceivedData": 6.508288002572954,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 23.671547677367926
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 116,
+        "averageExecutionTime": 0.0653375,
+        "averageSentData": 49.320414543151855,
+        "averageReceivedData": 2.991732361726463,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 24.308368555270135
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 117,
+        "averageExecutionTime": 0.0737,
+        "averageSentData": 38.67165660858154,
+        "averageReceivedData": 2.510560062713921,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 24.35451328009367
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 118,
+        "averageExecutionTime": 0.04465444444444445,
+        "averageSentData": 16.48380470275879,
+        "averageReceivedData": 1.0351423127576709,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 24.36422456987202
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 119,
+        "averageExecutionTime": 0.09447722222222223,
+        "averageSentData": 31.89473247528076,
+        "averageReceivedData": 2.0061670877039433,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 24.382685815915465
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 120,
+        "averageExecutionTime": 0.00543361111111111,
+        "averageSentData": 4.215709686279297,
+        "averageReceivedData": 0.27771514281630516,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 24.3904393510893
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 121,
+        "averageExecutionTime": 0.06829527777777777,
+        "averageSentData": 35.50237846374512,
+        "averageReceivedData": 2.279646422713995,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 24.508029813878238
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 122,
+        "averageExecutionTime": 0.05532111111111111,
+        "averageSentData": 16.181364059448242,
+        "averageReceivedData": 0.9635763047263026,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 24.714554748497903
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 123,
+        "averageExecutionTime": 0.002754722222222222,
+        "averageSentData": 2.431854248046875,
+        "averageReceivedData": 0.1560637066140771,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 24.72902488708496
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 124,
+        "averageExecutionTime": 0.05463472222222222,
+        "averageSentData": 56.54798412322998,
+        "averageReceivedData": 3.8140335213392973,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 24.73906036373228
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 125,
+        "averageExecutionTime": 0.026561666666666667,
+        "averageSentData": 14.410835266113281,
+        "averageReceivedData": 0.9840137716382742,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 24.74141184426844
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 126,
+        "averageExecutionTime": 0.05824555555555556,
+        "averageSentData": 34.309266090393066,
+        "averageReceivedData": 2.2344663608819246,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 24.754364013671875
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 127,
+        "averageExecutionTime": 0.07655749999999999,
+        "averageSentData": 25.66501235961914,
+        "averageReceivedData": 1.408411594107747,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 24.778728485107422
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 128,
+        "averageExecutionTime": 0.05166944444444444,
+        "averageSentData": 23.73721981048584,
+        "averageReceivedData": 1.384990654885769,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 24.94357967376709
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 129,
+        "averageExecutionTime": 0.14162166666666665,
+        "averageSentData": 31.85522174835205,
+        "averageReceivedData": 1.4489550767466426,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 25.10139101743698
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 130,
+        "averageExecutionTime": 0.1979811111111111,
+        "averageSentData": 41.20413589477539,
+        "averageReceivedData": 1.851864891126752,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 25.12878159340471
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 131,
+        "averageExecutionTime": 0.0662775,
+        "averageSentData": 27.19676685333252,
+        "averageReceivedData": 1.3962721955031157,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 25.275491459295154
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 132,
+        "averageExecutionTime": 0.23169166666666666,
+        "averageSentData": 153.45079040527344,
+        "averageReceivedData": 9.733965326100588,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 25.497665804810822
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 133,
+        "averageExecutionTime": 0.08628083333333333,
+        "averageSentData": 94.53591918945312,
+        "averageReceivedData": 6.938787326216698,
+        "averageAvgCpu": 8,
+        "averageAvgMem": 25.795505914837122
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 134,
+        "averageExecutionTime": 0.0380475,
+        "averageSentData": 12.883712768554688,
+        "averageReceivedData": 0.7284638695418835,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 25.869615342468023
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 135,
+        "averageExecutionTime": 0.00023916666666666666,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 25.925888061523438
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 136,
+        "averageExecutionTime": 0.059059999999999994,
+        "averageSentData": 16.483856201171875,
+        "averageReceivedData": 0.9815581534057856,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 25.867914129048586
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 137,
+        "averageExecutionTime": 0.04463444444444444,
+        "averageSentData": 13.31910514831543,
+        "averageReceivedData": 0.8611952159553766,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 25.872754777781665
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 138,
+        "averageExecutionTime": 0.002325833333333334,
+        "averageSentData": 1.0812807083129883,
+        "averageReceivedData": 0.028535927645862103,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 25.909574508666992
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 139,
+        "averageExecutionTime": 0.017535,
+        "averageSentData": 5.4314727783203125,
+        "averageReceivedData": 0.2927080150693655,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 26.04215383529663
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 140,
+        "averageExecutionTime": 0.0870463888888889,
+        "averageSentData": 34.245731353759766,
+        "averageReceivedData": 2.189073948189616,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 26.3111557001248
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 141,
+        "averageExecutionTime": 0.06117444444444445,
+        "averageSentData": 51.33212375640869,
+        "averageReceivedData": 3.3442263128235936,
+        "averageAvgCpu": 9,
+        "averageAvgMem": 26.33348396793008
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 142,
+        "averageExecutionTime": 0.07456111111111112,
+        "averageSentData": 28.04777240753174,
+        "averageReceivedData": 1.9066135436296463,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 26.361831665039062
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 143,
+        "averageExecutionTime": 0.0669136111111111,
+        "averageSentData": 44.66842079162598,
+        "averageReceivedData": 3.1568933371454477,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 26.33674683049321
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 144,
+        "averageExecutionTime": 0.06399472222222222,
+        "averageSentData": 38.864145278930664,
+        "averageReceivedData": 2.5700720231980085,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 26.288853875361383
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 145,
+        "averageExecutionTime": 0.0686336111111111,
+        "averageSentData": 24.889474868774414,
+        "averageReceivedData": 1.515696121379733,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 26.305532762780786
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 146,
+        "averageExecutionTime": 0.0622275,
+        "averageSentData": 20.975638389587402,
+        "averageReceivedData": 1.172199683263898,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 26.37284564971924
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 147,
+        "averageExecutionTime": 0.06422472222222221,
+        "averageSentData": 17.18106460571289,
+        "averageReceivedData": 0.9703314639627934,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 26.666267657652497
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 148,
+        "averageExecutionTime": 0.059293055555555564,
+        "averageSentData": 18.349934577941895,
+        "averageReceivedData": 1.0941593209281564,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 27.053017650730908
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 149,
+        "averageExecutionTime": 0.0625425,
+        "averageSentData": 31.016831398010254,
+        "averageReceivedData": 1.7794308317825198,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 27.58904134761542
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 150,
+        "averageExecutionTime": 0.05001222222222222,
+        "averageSentData": 15.780844688415527,
+        "averageReceivedData": 0.9802025342360139,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 27.972164982929826
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 151,
+        "averageExecutionTime": 0.05959305555555556,
+        "averageSentData": 33.9736213684082,
+        "averageReceivedData": 2.220892332494259,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 28.48019847087562
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 152,
+        "averageExecutionTime": 0.03477333333333334,
+        "averageSentData": 26.763093948364258,
+        "averageReceivedData": 1.6914923777803779,
+        "averageAvgCpu": 7,
+        "averageAvgMem": 29.042460918426514
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 153,
+        "averageExecutionTime": 0.055835,
+        "averageSentData": 30.383045196533203,
+        "averageReceivedData": 1.785441093146801,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 29.663541206158698
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 154,
+        "averageExecutionTime": 0.05078166666666667,
+        "averageSentData": 28.026915550231934,
+        "averageReceivedData": 1.7105490015819669,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 30.18347400147468
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 155,
+        "averageExecutionTime": 0.07228694444444445,
+        "averageSentData": 20.831774711608887,
+        "averageReceivedData": 0.9946681577712297,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 30.67242639698088
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 156,
+        "averageExecutionTime": 0.05990916666666667,
+        "averageSentData": 33.951637268066406,
+        "averageReceivedData": 2.210486433468759,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 31.26155542396009
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 157,
+        "averageExecutionTime": 0.06508888888888889,
+        "averageSentData": 46.74393272399902,
+        "averageReceivedData": 3.0531267384067178,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 31.890697605907917
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 158,
+        "averageExecutionTime": 0.01922972222222222,
+        "averageSentData": 5.4281206130981445,
+        "averageReceivedData": 0.2874026754871011,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 32.2896092729643
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 159,
+        "averageExecutionTime": 0.07345527777777779,
+        "averageSentData": 20.591681480407715,
+        "averageReceivedData": 1.1080303201451898,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 32.627750396728516
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 160,
+        "averageExecutionTime": 0.09510805555555557,
+        "averageSentData": 125.8898401260376,
+        "averageReceivedData": 7.674560106359422,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 33.54044297616929
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 161,
+        "averageExecutionTime": 0.051104444444444445,
+        "averageSentData": 30.671427726745605,
+        "averageReceivedData": 2.1593717662617564,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 33.57499296683818
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 162,
+        "averageExecutionTime": 0.040598888888888886,
+        "averageSentData": 20.682887077331543,
+        "averageReceivedData": 1.3016080539673567,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 33.57975307200104
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 163,
+        "averageExecutionTime": 0.070705,
+        "averageSentData": 21.23953914642334,
+        "averageReceivedData": 1.2666317196562886,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 33.584630489349365
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 164,
+        "averageExecutionTime": 0.08306138888888888,
+        "averageSentData": 35.669355392456055,
+        "averageReceivedData": 2.4664837568998337,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 33.60427304264158
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 165,
+        "averageExecutionTime": 0.0695475,
+        "averageSentData": 28.03484535217285,
+        "averageReceivedData": 1.4613948930054903,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 33.65069031715393
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 166,
+        "averageExecutionTime": 0.09381555555555557,
+        "averageSentData": 32.458985328674316,
+        "averageReceivedData": 2.0339212585240602,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 33.68524852953851
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 167,
+        "averageExecutionTime": 0.04928805555555555,
+        "averageSentData": 29.18609046936035,
+        "averageReceivedData": 1.8484159167855978,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 33.70692211575806
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 168,
+        "averageExecutionTime": 0.06079611111111111,
+        "averageSentData": 33.11726951599121,
+        "averageReceivedData": 2.162372482009232,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 33.73233222961426
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 169,
+        "averageExecutionTime": 0,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 0
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 170,
+        "averageExecutionTime": 0.07180249999999999,
+        "averageSentData": 24.9392671585083,
+        "averageReceivedData": 1.409523637033999,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 33.8827434880659
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 171,
+        "averageExecutionTime": 0.062435833333333336,
+        "averageSentData": 43.367984771728516,
+        "averageReceivedData": 2.706873773597181,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 33.92543753236532
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 172,
+        "averageExecutionTime": 0.07555111111111111,
+        "averageSentData": 79.06452465057373,
+        "averageReceivedData": 5.400307518430054,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 33.980459213256836
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 173,
+        "averageExecutionTime": 0.0032944444444444445,
+        "averageSentData": 1.2312555313110352,
+        "averageReceivedData": 0.04364509508013725,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 34.04095649719238
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 174,
+        "averageExecutionTime": 0.05744694444444444,
+        "averageSentData": 34.40042018890381,
+        "averageReceivedData": 2.3169003054499626,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.07422359101474
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 175,
+        "averageExecutionTime": 0.07664527777777777,
+        "averageSentData": 46.31869888305664,
+        "averageReceivedData": 3.432510598562658,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 34.09261866938323
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 176,
+        "averageExecutionTime": 0.08393888888888888,
+        "averageSentData": 31.78386116027832,
+        "averageReceivedData": 2.143546880222857,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.09101516287774
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 177,
+        "averageExecutionTime": 0.06959888888888889,
+        "averageSentData": 18.384809494018555,
+        "averageReceivedData": 0.930961268953979,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 34.09626317024231
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 178,
+        "averageExecutionTime": 0.07948972222222223,
+        "averageSentData": 54.41581916809082,
+        "averageReceivedData": 3.5831245919689536,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 34.10118007659912
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 179,
+        "averageExecutionTime": 0.0032958333333333333,
+        "averageSentData": 2.314441680908203,
+        "averageReceivedData": 0.1499406136572361,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 34.10399627685547
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 180,
+        "averageExecutionTime": 0.09797472222222223,
+        "averageSentData": 34.12642288208008,
+        "averageReceivedData": 2.0398376965895295,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.1070196358487
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 181,
+        "averageExecutionTime": 0.0052855555555555555,
+        "averageSentData": 3.8120479583740234,
+        "averageReceivedData": 0.17782952263951302,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 34.10677973367274
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 182,
+        "averageExecutionTime": 0.004253611111111111,
+        "averageSentData": 1.4737005233764648,
+        "averageReceivedData": 0.08339196350425482,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.10861396789551
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 183,
+        "averageExecutionTime": 0.017409166666666667,
+        "averageSentData": 9.34717082977295,
+        "averageReceivedData": 0.6355238854885101,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 34.11662244796753
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 184,
+        "averageExecutionTime": 0.01820388888888889,
+        "averageSentData": 4.661508560180664,
+        "averageReceivedData": 0.24295579362660646,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 34.120177797973156
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 185,
+        "averageExecutionTime": 0.048228888888888884,
+        "averageSentData": 23.527523040771484,
+        "averageReceivedData": 1.3746817596256733,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.11702797561884
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 186,
+        "averageExecutionTime": 0.07224166666666666,
+        "averageSentData": 110.38157558441162,
+        "averageReceivedData": 6.370785727165639,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 34.131367307156324
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 187,
+        "averageExecutionTime": 0.07110722222222222,
+        "averageSentData": 19.699060440063477,
+        "averageReceivedData": 1.1024943115189672,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 34.13780081272125
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 188,
+        "averageExecutionTime": 0.0166225,
+        "averageSentData": 25.045509338378906,
+        "averageReceivedData": 1.4899913175031543,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 34.14182186126709
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 189,
+        "averageExecutionTime": 0.012541388888888888,
+        "averageSentData": 6.368979454040527,
+        "averageReceivedData": 0.38692841306328773,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.151529947295785
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 190,
+        "averageExecutionTime": 0.0031969444444444445,
+        "averageSentData": 1.6063308715820312,
+        "averageReceivedData": 0.08754391502588987,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 34.153825759887695
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 191,
+        "averageExecutionTime": 0.01439861111111111,
+        "averageSentData": 7.25624942779541,
+        "averageReceivedData": 0.48203867115080357,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.15558896679431
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 192,
+        "averageExecutionTime": 0.10114361111111111,
+        "averageSentData": 25.125492095947266,
+        "averageReceivedData": 1.4487932678312063,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 34.158246661536396
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 193,
+        "averageExecutionTime": 0.03326333333333333,
+        "averageSentData": 10.9866943359375,
+        "averageReceivedData": 0.6167485639452934,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.16193745844066
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 194,
+        "averageExecutionTime": 0.03257194444444444,
+        "averageSentData": 18.571683883666992,
+        "averageReceivedData": 1.0470616593956947,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 34.161889139562845
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 195,
+        "averageExecutionTime": 0.0754713888888889,
+        "averageSentData": 15.33613395690918,
+        "averageReceivedData": 0.7727557849138975,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 34.163911706767976
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 196,
+        "averageExecutionTime": 0.056867777777777774,
+        "averageSentData": 22.52885341644287,
+        "averageReceivedData": 1.4488354176282883,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.16606697626412
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 197,
+        "averageExecutionTime": 0.061316388888888886,
+        "averageSentData": 18.257097244262695,
+        "averageReceivedData": 0.9880700502544641,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.16895689256489
+      },
+      {
+        "availableFQEName": "Presto",
+        "queryId": 198,
+        "averageExecutionTime": 0.038919444444444444,
+        "averageSentData": 11.307034492492676,
+        "averageReceivedData": 0.5995378894731402,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 34.17177687678486
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 199,
+        "averageExecutionTime": 0.006998611111111112,
+        "averageSentData": 3.762350082397461,
+        "averageReceivedData": 0.30969972163438797,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 2.8400888442993164
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 200,
+        "averageExecutionTime": 0.006346944444444444,
+        "averageSentData": 4.142969131469727,
+        "averageReceivedData": 0.06847841013222933,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 3.719908395782113
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 201,
+        "averageExecutionTime": 0.005805555555555555,
+        "averageSentData": 10.725740432739258,
+        "averageReceivedData": 0.2536832643672824,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 3.873697916045785
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 202,
+        "averageExecutionTime": 0.0025061111111111113,
+        "averageSentData": 2.0011768341064453,
+        "averageReceivedData": 0.04921858198940754,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 3.9794845581054688
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 203,
+        "averageExecutionTime": 0.0016769444444444444,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 4.013221740722656
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 204,
+        "averageExecutionTime": 0.00690361111111111,
+        "averageSentData": 2.1307249069213867,
+        "averageReceivedData": 0.1679132105782628,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 4.079960823059082
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 205,
+        "averageExecutionTime": 0.023399722222222225,
+        "averageSentData": 11.580931663513184,
+        "averageReceivedData": 0.8414158038794994,
+        "averageAvgCpu": 5,
+        "averageAvgMem": 4.115168483927846
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 206,
+        "averageExecutionTime": 0.03754805555555556,
+        "averageSentData": 46.84207534790039,
+        "averageReceivedData": 4.336056913249195,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 8.785621643066406
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 207,
+        "averageExecutionTime": 0.005066944444444444,
+        "averageSentData": 3.6096181869506836,
+        "averageReceivedData": 0.22794670332223177,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 11.298306782729924
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 208,
+        "averageExecutionTime": 0.06527805555555555,
+        "averageSentData": 4.813807487487793,
+        "averageReceivedData": 0.03276332560926676,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.299951680004597
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 209,
+        "averageExecutionTime": 0.005491388888888889,
+        "averageSentData": 4.423453330993652,
+        "averageReceivedData": 0.17013957630842924,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.30442174244672
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 210,
+        "averageExecutionTime": 0.006226666666666668,
+        "averageSentData": 1.134629249572754,
+        "averageReceivedData": 0.10265410598367453,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.306934356689453
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 211,
+        "averageExecutionTime": 0.004812777777777778,
+        "averageSentData": 3.096066474914551,
+        "averageReceivedData": 0.2200438492000103,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 11.331748962402344
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 212,
+        "averageExecutionTime": 0.009114444444444444,
+        "averageSentData": 5.149588584899902,
+        "averageReceivedData": 0.37013147957623005,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.36411590501666
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 213,
+        "averageExecutionTime": 0.0006697222222222223,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.550785064697266
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 214,
+        "averageExecutionTime": 0.008475,
+        "averageSentData": 26.679410934448242,
+        "averageReceivedData": 0.17560090497136116,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 11.628885269165039
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 215,
+        "averageExecutionTime": 0.0011163888888888888,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.655906677246094
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 216,
+        "averageExecutionTime": 0.0031891666666666665,
+        "averageSentData": 11.879678726196289,
+        "averageReceivedData": 0.024370149709284306,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.66485595703125
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 217,
+        "averageExecutionTime": 0.002410277777777778,
+        "averageSentData": 0.7497320175170898,
+        "averageReceivedData": 0.03937187884002924,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.677934646606445
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 218,
+        "averageExecutionTime": 0.005955555555555555,
+        "averageSentData": 23.550546646118164,
+        "averageReceivedData": 0.1751064108684659,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 11.686414082534611
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 219,
+        "averageExecutionTime": 0.0055125,
+        "averageSentData": 3.0785093307495117,
+        "averageReceivedData": 0.08865406643599272,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.704252878203988
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 220,
+        "averageExecutionTime": 0.00019083333333333333,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.703323364257812
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 221,
+        "averageExecutionTime": 0.005378055555555556,
+        "averageSentData": 3.20168399810791,
+        "averageReceivedData": 0.2898037238046527,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 11.707117715850472
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 222,
+        "averageExecutionTime": 0.009456944444444443,
+        "averageSentData": 3.7713136672973633,
+        "averageReceivedData": 0.14485765621066093,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 11.71710205078125
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 223,
+        "averageExecutionTime": 0.0014327777777777776,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.734012603759766
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 224,
+        "averageExecutionTime": 0.0001636111111111111,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.738059997558594
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 225,
+        "averageExecutionTime": 0.004790555555555556,
+        "averageSentData": 0.2745332717895508,
+        "averageReceivedData": 0.0013925712555646896,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.738043466582894
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 226,
+        "averageExecutionTime": 0.004103888888888888,
+        "averageSentData": 0.3994617462158203,
+        "averageReceivedData": 0.031040677800774574,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.737415313720703
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 227,
+        "averageExecutionTime": 0.004039722222222222,
+        "averageSentData": 0.3605079650878906,
+        "averageReceivedData": 0.0010298937559127808,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.743785858154297
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 228,
+        "averageExecutionTime": 0.0023972222222222225,
+        "averageSentData": 12.497785568237305,
+        "averageReceivedData": 0.02686984185129404,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.786365509033203
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 229,
+        "averageExecutionTime": 0.008074999999999999,
+        "averageSentData": 13.486250877380371,
+        "averageReceivedData": 0.3231018288061023,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 11.799359321594238
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 230,
+        "averageExecutionTime": 0.017066388888888888,
+        "averageSentData": 16.68289852142334,
+        "averageReceivedData": 0.7805286794900894,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 11.831389904022217
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 231,
+        "averageExecutionTime": 0.009852222222222222,
+        "averageSentData": 8.11617660522461,
+        "averageReceivedData": 0.3191540027037263,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 11.87826919555664
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 232,
+        "averageExecutionTime": 0.003127777777777778,
+        "averageSentData": 8.512662887573242,
+        "averageReceivedData": 0.0321430005133152,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 11.905889511108398
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 233,
+        "averageExecutionTime": 0.022024722222222223,
+        "averageSentData": 15.887147903442383,
+        "averageReceivedData": 1.2428078725934029,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.906051253899932
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 234,
+        "averageExecutionTime": 0.006623888888888888,
+        "averageSentData": 1.7026491165161133,
+        "averageReceivedData": 0.14847192633897066,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 11.901529947295785
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 235,
+        "averageExecutionTime": 0.0018594444444444444,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.905715942382812
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 236,
+        "averageExecutionTime": 0.018595833333333336,
+        "averageSentData": 11.250452041625977,
+        "averageReceivedData": 1.0365930870175362,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 11.908846536651254
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 237,
+        "averageExecutionTime": 0.0021869444444444445,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.922203063964844
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 238,
+        "averageExecutionTime": 0.001601111111111111,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.928863525390625
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 239,
+        "averageExecutionTime": 0.0026211111111111114,
+        "averageSentData": 1.624755859375,
+        "averageReceivedData": 0.020368730649352074,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.939689636230469
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 240,
+        "averageExecutionTime": 0.010225555555555555,
+        "averageSentData": 14.938048362731934,
+        "averageReceivedData": 0.42945502419024706,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 11.94951400719583
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 241,
+        "averageExecutionTime": 0.0017525000000000002,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 11.993095397949219
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 242,
+        "averageExecutionTime": 0.007579166666666666,
+        "averageSentData": 3.5813493728637695,
+        "averageReceivedData": 0.30764549039304256,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 12.004057884216309
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 243,
+        "averageExecutionTime": 0.0034358333333333337,
+        "averageSentData": 8.366840362548828,
+        "averageReceivedData": 0.030719212256371975,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 12.006538391113281
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 244,
+        "averageExecutionTime": 0.0005786111111111112,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 12.006622314453125
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 245,
+        "averageExecutionTime": 0.0030116666666666664,
+        "averageSentData": 0.8309173583984375,
+        "averageReceivedData": 0.0501002399250865,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 12.011201858520508
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 246,
+        "averageExecutionTime": 0.004174166666666666,
+        "averageSentData": 1.1375417709350586,
+        "averageReceivedData": 0.10987130273133516,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 12.003910064697266
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 247,
+        "averageExecutionTime": 0.0036211111111111114,
+        "averageSentData": 45.80134201049805,
+        "averageReceivedData": 0.29225370194762945,
+        "averageAvgCpu": 8,
+        "averageAvgMem": 13.8800048828125
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 248,
+        "averageExecutionTime": 0.013495555555555556,
+        "averageSentData": 7.607861518859863,
+        "averageReceivedData": 0.26733378879725933,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.061224800534546
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 249,
+        "averageExecutionTime": 0.001085,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.266315460205078
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 250,
+        "averageExecutionTime": 0.008389166666666666,
+        "averageSentData": 4.43476676940918,
+        "averageReceivedData": 0.2092432901263237,
+        "averageAvgCpu": 14,
+        "averageAvgMem": 16.3913516998291
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 251,
+        "averageExecutionTime": 0.003059166666666667,
+        "averageSentData": 10.874897003173828,
+        "averageReceivedData": 0.06400900799781084,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.576379776000977
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 252,
+        "averageExecutionTime": 0.005485555555555555,
+        "averageSentData": 4.288431167602539,
+        "averageReceivedData": 0.15788810048252344,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.749228158965707
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 253,
+        "averageExecutionTime": 0.011055833333333334,
+        "averageSentData": 3.000533103942871,
+        "averageReceivedData": 0.24223558977246284,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.8864730829373
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 254,
+        "averageExecutionTime": 0.001979166666666667,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.906932830810547
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 255,
+        "averageExecutionTime": 0.015344722222222221,
+        "averageSentData": 21.574158668518066,
+        "averageReceivedData": 0.6314140865579247,
+        "averageAvgCpu": 6,
+        "averageAvgMem": 16.928571972995996
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 256,
+        "averageExecutionTime": 0.003149722222222222,
+        "averageSentData": 0.16463470458984375,
+        "averageReceivedData": 0.003411318175494671,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.935949325561523
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 257,
+        "averageExecutionTime": 0.010171111111111112,
+        "averageSentData": 41.718820571899414,
+        "averageReceivedData": 0.6497577149420977,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 16.959536742419004
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 258,
+        "averageExecutionTime": 0.012176111111111112,
+        "averageSentData": 12.64472770690918,
+        "averageReceivedData": 1.1356133157387376,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 16.998318989761174
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 259,
+        "averageExecutionTime": 0.0020958333333333332,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 17.037132263183594
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 260,
+        "averageExecutionTime": 0.0022224999999999996,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 17.038822174072266
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 261,
+        "averageExecutionTime": 0.012001111111111112,
+        "averageSentData": 7.354378700256348,
+        "averageReceivedData": 0.6921250578016043,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 17.056931813247502
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 262,
+        "averageExecutionTime": 0.0085875,
+        "averageSentData": 1.4548606872558594,
+        "averageReceivedData": 0.1102281752973795,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 17.076321601867676
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 263,
+        "averageExecutionTime": 0.004573055555555555,
+        "averageSentData": 4.474743843078613,
+        "averageReceivedData": 0.230629020370543,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.643271127715707
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 264,
+        "averageExecutionTime": 0.0006625,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.424571990966797
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 265,
+        "averageExecutionTime": 0.0002388888888888889,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.429012298583984
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 266,
+        "averageExecutionTime": 0.0004983333333333333,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.432682037353516
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 267,
+        "averageExecutionTime": 0.0019022222222222222,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.433670043945312
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 268,
+        "averageExecutionTime": 0.005558055555555556,
+        "averageSentData": 21.808923721313477,
+        "averageReceivedData": 0.22915950510650873,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.44156010914594
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 269,
+        "averageExecutionTime": 0.003993333333333333,
+        "averageSentData": 0.34301280975341797,
+        "averageReceivedData": 0.023150797002017498,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.441373825073242
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 270,
+        "averageExecutionTime": 0.007475277777777778,
+        "averageSentData": 3.5213117599487305,
+        "averageReceivedData": 0.2976531311869621,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.432631492614746
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 271,
+        "averageExecutionTime": 0.0038461111111111113,
+        "averageSentData": 0.5516366958618164,
+        "averageReceivedData": 0.01600232906639576,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.445436477661133
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 272,
+        "averageExecutionTime": 0.0051197222222222226,
+        "averageSentData": 2.144285202026367,
+        "averageReceivedData": 0.18786307610571384,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.448965707793832
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 273,
+        "averageExecutionTime": 0.0007008333333333333,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.456745147705078
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 274,
+        "averageExecutionTime": 0.0011255555555555554,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.442031860351562
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 275,
+        "averageExecutionTime": 0.0005233333333333333,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.44721221923828
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 276,
+        "averageExecutionTime": 0.02370083333333333,
+        "averageSentData": 15.803252220153809,
+        "averageReceivedData": 1.3156107077375054,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.44440182764083
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 277,
+        "averageExecutionTime": 0.0036288888888888885,
+        "averageSentData": 1.2574529647827148,
+        "averageReceivedData": 0.11165281850844622,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.44598960876465
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 278,
+        "averageExecutionTime": 0.013144444444444445,
+        "averageSentData": 7.023922920227051,
+        "averageReceivedData": 0.545038565993309,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.452463150024414
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 279,
+        "averageExecutionTime": 0.0012094444444444444,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.45391082763672
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 280,
+        "averageExecutionTime": 0.004099166666666666,
+        "averageSentData": 2.0043344497680664,
+        "averageReceivedData": 0.1962943198159337,
+        "averageAvgCpu": 4,
+        "averageAvgMem": 16.452375411987305
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 281,
+        "averageExecutionTime": 0.0013486111111111112,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.446537017822266
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 282,
+        "averageExecutionTime": 0.003751388888888889,
+        "averageSentData": 1.2430000305175781,
+        "averageReceivedData": 0.11149969696998596,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 16.45130729675293
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 283,
+        "averageExecutionTime": 0.0010025,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.45404815673828
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 284,
+        "averageExecutionTime": 0.007246388888888889,
+        "averageSentData": 2.9221458435058594,
+        "averageReceivedData": 0.19977173395454884,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.45866584777832
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 285,
+        "averageExecutionTime": 0.012135,
+        "averageSentData": 44.052738189697266,
+        "averageReceivedData": 0.8837713217362761,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 16.474058786407113
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 286,
+        "averageExecutionTime": 0.0008305555555555556,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.4803466796875
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 287,
+        "averageExecutionTime": 0.012635833333333332,
+        "averageSentData": 10.20222282409668,
+        "averageReceivedData": 0.5096237631514668,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.4754002885893
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 288,
+        "averageExecutionTime": 0.02804861111111111,
+        "averageSentData": 89.38324356079102,
+        "averageReceivedData": 3.8766094287857413,
+        "averageAvgCpu": 3,
+        "averageAvgMem": 16.52060083206743
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 289,
+        "averageExecutionTime": 0.0017677777777777776,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.524139404296875
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 290,
+        "averageExecutionTime": 0.003714722222222222,
+        "averageSentData": 2.020596504211426,
+        "averageReceivedData": 0.16420377884060144,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.543567657470703
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 291,
+        "averageExecutionTime": 0.001011388888888889,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.55628204345703
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 292,
+        "averageExecutionTime": 0.017219722222222223,
+        "averageSentData": 43.6967887878418,
+        "averageReceivedData": 1.6417026156559587,
+        "averageAvgCpu": 2,
+        "averageAvgMem": 16.59113073348999
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 293,
+        "averageExecutionTime": 0.0037747222222222223,
+        "averageSentData": 2.1301326751708984,
+        "averageReceivedData": 0.16602272167801857,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.604963302612305
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 294,
+        "averageExecutionTime": 0.001676111111111111,
+        "averageSentData": 0,
+        "averageReceivedData": 0,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.604755401611328
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 295,
+        "averageExecutionTime": 0.007890833333333333,
+        "averageSentData": 6.080925941467285,
+        "averageReceivedData": 0.33995361905544996,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.608659744262695
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 296,
+        "averageExecutionTime": 0.002656944444444444,
+        "averageSentData": 3.586825370788574,
+        "averageReceivedData": 0.021622558124363422,
+        "averageAvgCpu": 1,
+        "averageAvgMem": 16.616153717041016
+      },
+      {
+        "availableFQEName": "Trino",
+        "queryId": 297,
+        "averageExecutionTime": 0.005112222222222223,
+        "averageSentData": 1.1107044219970703,
+        "averageReceivedData": 0.00077016931027174,
+        "averageAvgCpu": 0,
+        "averageAvgMem": 16.63659413624555
+      }
+    ]
+  }

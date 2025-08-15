@@ -1,0 +1,23 @@
+[
+  {
+    "name": "postgres",
+    "username": "postgres",
+    "password": "123456",
+    "url": "jdbc:postgresql://postgres:5432/db1",
+    "tables": ["lineitem", "part", "partsupp", "supplier", "customer", "orders", "nation", "region"]
+  },
+  {
+    "name": "mariadb",
+    "username": "mariadb",
+    "password": "123456",
+    "url": "jdbc:mysql://mariadb:3306/db1",
+    "tables": ["lineitem", "part", "partsupp", "supplier", "customer", "orders", "nation", "region"]
+  },
+  {
+    "name": "mysql",
+    "username": "mysql",
+    "password": "123456",
+    "url": "jdbc:mysql://mysql:3306/db1?useSSL=false",
+    "tables": ["lineitem", "part", "partsupp", "supplier", "customer", "orders", "nation", "region"]
+  }
+]

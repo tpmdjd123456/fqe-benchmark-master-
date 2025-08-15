@@ -1,0 +1,33 @@
+services:
+  dremio-coordinator:
+    image: dremio/dremio-oss:24.2.6
+    volumes:
+      - ./dremio-coordinator/dremio.conf:/opt/dremio/conf/dremio.conf
+    ports:
+      - "2181:2181"
+      - "9047:9047"
+      - "32010:32010"
+      - "31010:31010"
+      - "9590:9090"
+    networks:
+      - fqe-network
+    environment:
+      - DREMIO_MAX_MEMORY_SIZE_MB=16384
+      #- DREMIO_MAX_DIRECT_MEMORY_SIZE_MB=16384
+
+  dremio-worker:
+    image: dremio/dremio-oss:24.2.6
+    networks:
+      - fqe-network
+    environment:
+      - DREMIO_MAX_MEMORY_SIZE_MB=16384
+      #- DREMIO_MAX_DIRECT_MEMORY_SIZE_MB=16384
+    volumes:
+      - ./dremio-worker/dremio.conf:/opt/dremio/conf/dremio.conf
+    depends_on:
+      - dremio-coordinator
+
+networks:
+  fqe-network:
+    name: fqe-network
+    external: true

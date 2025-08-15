@@ -1,0 +1,12 @@
+version: '3.9'
+
+services:
+  drill:
+    image: apache/drill:latest
+    stdin_open: true
+    ports:
+      - "8047:8047"   # user HTTP, replace with just "8047" for --scale
+      - "31010:31010" # user RPC and JDBC, replace with just "31010" for --scale
+    volumes:
+      - ../postgresql-42.7.3.jar:/opt/drill/jars/3rdparty/postgresql-42.7.3.jar
+      - ../mysql-connector-j-8.3.0.jar:/opt/drill/jars/3rdparty/mysql-connector-j-8.3.0.jar

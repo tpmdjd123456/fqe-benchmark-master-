@@ -1,0 +1,64 @@
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+logs/
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+pyplots/__pycache__/plot.cpython-312.pyc
+
+/.idea/markdown.xml
+.kotlin
+
+/database/spring-backend.mv.db
+/database/spring-backend.trace.db
+/database/test.db.mv.db
+/database/test.db.trace.db
+/data/spring-backend.mv.db
+/data/spring-backend.trace.db
+/spring-backend/data/spring-backend.mv.
+/spring-backend/data/spring-backend.mv.db
+/results/
+
+node_modules
+
+/spring-backend/data/
+openapi.json
